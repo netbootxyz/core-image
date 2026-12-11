@@ -1,4 +1,4 @@
-FROM docker:28.0.0
+FROM docker:29.10.2
 
 RUN \
  mkdir /image
